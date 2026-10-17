@@ -1,11 +1,11 @@
 ---
 title: "ملف الأعمال"
-description: "مهندسة برمجيات متخصصة في تطوير الواجهات الأمامية (Frontend) والـ SEO التقني (Technical SEO)."
+description: "مهندسة برمجيات · Angular · TypeScript · Full Stack"
 summary: >-
-  مهندسة برمجيات بخبرة مهنية تتجاوز 3.5 سنوات في تطوير الويب، تشمل بناء الواجهات الأمامية والخلفية وتطبيقات الـ Full-Stack. 
-  متمرسة في تطوير واجهات مستخدم عالية الأداء قائمة على المكونات (Component-driven UI) باستخدام Angular وReact وTypeScript. 
-  تمتلك خبرة عملية في تطوير الخدمات الخلفية باستخدام Node.js وExpress.js وASP.NET Core، مع كفاءة عالية في التعامل مع مختلف طبقات التطبيق — 
-  بدءاً من تصميم وبناء الـ REST APIs ودمج قواعد البيانات (العلائقية وغير العلائقية)، وصولاً إلى تحسين الأداء، كتابة الاختبارات (Testing)، وتطبيق مبادئ المعمارية النظيفة (Clean Architecture).
+  مهندسة برمجيات بخبرة مهنية تقارب 4 سنوات في بناء تطبيقات الويب، باستخدام Angular وTypeScript بشكل أساسي،
+  إلى جانب خبرة في تطوير تطبيقات الـ Full-Stack والخدمات الخلفية (Backend).
+  أستمتع بفهم النظام ككل — من الواجهة والمعمارية البرمجية، إلى الـ APIs والبيانات والاختبارات والأداء والنشر.
+  وقد توسّعت اهتماماتي تدريجياً لتتجاوز التطوير البرمجي اليومي نحو الأمن السيبراني، والأنظمة الذكية، وهندسة الحاسوب، والبحث العلمي.
 
 experience:
   - role: "مهندسة برمجيات"
@@ -26,20 +26,39 @@ experience:
 projects:
   - name: "لوحة تحليلات SEO"
     type: "Full-Stack"
-    stack: ["Angular", "Node.js", "MongoDB", "TypeScript", "Express.js"]
+    stack: ["Angular", "TypeScript", "Node.js", "Express.js", "MongoDB", "Technical SEO"]
     description: >-
-      أداة متكاملة لتحليل الـ SEO، تقوم باستخراج العناصر الأساسية لصفحات الويب (Meta Tags، العناوين، Open Graph، والصور) لأي رابط وتقييمها برقم من 0 إلى 100. 
-      يتضمن التطبيق سجلًا للتحليلات السابقة، مخططات بيانية للمقارنة، تتبع التغييرات في النتائج، وميزة تصدير البيانات بصيغة JSON.
+      أداة ويب لتحليل الـ SEO، تقوم بتقييم الصفحات والبيانات الوصفية (Metadata) وبيانات Open Graph
+      والروابط الأساسية (Canonical URLs) ومؤشرات إمكانية الوصول (Accessibility) وغيرها من عوامل الـ SEO التقني.
+      تستخرج العناصر الأساسية لأي رابط وتقيّمها برقم من 0 إلى 100، مع سجل للتحليلات السابقة،
+      ومخططات بيانية للمقارنة، وتتبع التغييرات في النتائج، وميزة تصدير البيانات بصيغة JSON.
     repo: "https://github.com/malakh727/seo-dashboard"
+    liveUrl: null
+  - name: "دراسة أمان الكود المولّد بالذكاء الاصطناعي"
+    type: "Research"
+    stack: ["AI", "Security", "Research", "JavaScript"]
+    description: >-
+      مشروع بحثي يدرس الثغرات الأمنية في كود الويب المولّد بالذكاء الاصطناعي، من خلال مجموعة موسّعة
+      من حالات الاختبار (Test Cases) وتحليل أمني منهجي.
+    repo: "https://github.com/malakh727/ai-code-security-study"
     liveUrl: null
   - name: "متتبع القراءة"
     type: "Frontend"
-    stack: ["Next.js", "React", "Zustand", "TypeScript", "Tailwind"]
+    stack: ["React", "Next.js", "TypeScript", "Zustand", "Tailwind"]
     description: >-
-      تطبيق متكامل (Client-side) لتتبع قراءة الكتب والمقالات وغيرها. يدعم تصنيف الكتب في رفوف شخصية (أريد القراءة / أقرأ الآن / تم الانتهاء)، 
-      التقييم بنظام النجوم، تتبع تقدم القراءة، والبحث الفوري عن الكتب عبر Open Library API.
+      تطبيق شخصي (Client-side) لتتبع قراءة الكتب والمقالات وغيرها، يستكشف أساليب تطوير React الحديثة،
+      وإدارة حالة التطبيق (State)، وتجربة المستخدم. يدعم تصنيف الكتب في رفوف شخصية
+      (أريد القراءة / أقرأ الآن / تم الانتهاء)، التقييم بنظام النجوم، تتبع تقدم القراءة،
+      والبحث الفوري عن الكتب عبر Open Library API.
     repo: "https://github.com/malakh727/reading-tracker"
     liveUrl: null
+  - name: "Wing Meets Star"
+    type: "Personal Project"
+    stack: ["Astro", "Web"]
+    description: >-
+      مساحتي الرقمية الشخصية — حيث تلتقي البرمجة بالكتابة والفضول، وكل ما أعود إليه مراراً.
+    repo: "https://github.com/malakh727/wing-meets-star"
+    liveUrl: "https://wing-meets-star.vercel.app/"
   - name: "In-One-Touch"
     type: "Full-Stack"
     stack: ["React", "Node.js", "PostgreSQL", "Docker", "Express.js"]
@@ -59,22 +78,40 @@ projects:
     repo: "https://github.com/malakh727/.net-task-flow"
     liveUrl: null
 
+research:
+  - title: "Is AI-Generated Web Code Vulnerability-Free?"
+    venue: "ورقة مؤتمر · 2026"
+    description: >-
+      بحث يدرس الثغرات الأمنية التي قد تظهر في كود الويب المولّد بالذكاء الاصطناعي، ويقيّم التطبيقات
+      المولّدة آلياً من خلال تحليل أمني منهجي.
+    links:
+      - label: "عرض الورقة على IEEE Xplore ↗"
+        href: "https://ieeexplore.ieee.org/document/11657834"
+  - title: "Molecular Physics"
+    venue: "نشر في مجلة علمية · 2025"
+    description: >-
+      مشاركة في تأليف بحث يدرس التأثيرات النظائرية الجزيئية في ثاني أكسيد الكربون (CO₂)،
+      نُشر في مجلة Molecular Physics.
+    links:
+      - label: "قراءة الورقة ↗"
+        href: "https://doi.org/10.1080/00268976.2025.2550568"
+
 skillGroups:
-  - label: "الواجهة الأمامية"
+  - label: "تطوير الويب والتطبيقات"
     skills:
       [
         "Angular",
-        "Astro",
+        "TypeScript",
+        "JavaScript",
         "React",
         "Next.js",
-        "JavaScript",
-        "TypeScript",
-        "HTML",
-        "CSS",
-        "Tailwind",
+        "Astro",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
         "DaisyUI",
       ]
-  - label: "الخدمات الخلفية وقواعد البيانات"
+  - label: "الخدمات الخلفية والبيانات"
     skills:
       [
         "Node.js",
@@ -85,12 +122,12 @@ skillGroups:
         "Frontmatter CMS",
         "Deno",
       ]
-  - label: "جودة البرمجيات والاختبار"
-    skills: ["Karma", "Spectator", "Cypress", "Playwright"]
-  - label: "الـ SEO والتحليلات الرقمية"
-    skills: ["Technical SEO", "Google Search Console", "Google Analytics 4"]
-  - label: "الأدوات وأنظمة التشغيل"
-    skills: ["Git", "Docker", "Monorepo", "Linux", "Figma"]
+  - label: "الاختبار والجودة"
+    skills: ["Cypress", "Playwright", "Karma", "Spectator"]
+  - label: "الـ SEO والأداء والتحليلات"
+    skills: ["Technical SEO", "Google Search Console", "GA4"]
+  - label: "البنية التحتية والأدوات"
+    skills: ["Git", "Docker", "Monorepo", "Linux", "AWS", "Vercel", "Figma"]
   - label: "المفاهيم البرمجية"
     skills:
       [
@@ -107,7 +144,7 @@ education:
   - degree: "ماجستير في هندسة أنظمة الحاسوب الذكية والآمنة"
     school: "الجامعة الهاشمية"
     period: "2025 – حاليًا"
-    note: null
+    note: "توسيع خلفيتي في هندسة الحاسوب، والأمن السيبراني، والأنظمة الذكية، ومنهجية البحث العلمي"
   - degree: "بكالوريوس هندسة الحاسوب"
     school: "جامعة البلقاء التطبيقية — كلية الهندسة التكنولوجية"
     period: "2018 – 2023"
@@ -115,10 +152,6 @@ education:
 
 activities:
   - text: "قيادة ورش عمل وجلسات تعليمية في HTML و CSS و JavaScript، والمساهمة في إثراء المحتوى التقني لمجتمع IEEE BAU CS"
-  - text: "مشاركة في تأليف ورقة بحثية في علم الفلك نُشرت في مجلة Molecular Physics العالمية (2025)."
-    links:
-      - label: "الورقة البحثية ↗"
-        href: "https://www.tandfonline.com/doi/full/10.1080/00268976.2025.2550568"
   - text: "إرشاد وتوجيه المتدربين في بيئة العمل، وتقديم الدعم ومراجعة المخرجات البرمجية (Code Review)"
 
 contact:

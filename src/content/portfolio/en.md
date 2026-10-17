@@ -1,13 +1,13 @@
 ---
 title: "Portfolio"
-description: "Software Engineer specialising in Web Development"
+description: "Software Engineer · Angular · TypeScript · Full Stack"
 summary: >-
-  Software Engineer with 3.5+ years of professional experience across frontend, backend, and
-  full-stack web development. Proficient in Angular, React, and TypeScript on the frontend, with
-  hands-on backend experience using Node.js, Express.js, and ASP.NET Core. Comfortable working
-  across the stack — from building performant, component-driven UIs to designing REST APIs and
-  integrating relational and NoSQL databases. Strong foundation in testing, performance
-  optimisation, and clean architecture.
+  Software Engineer with around 4 years of professional experience building web applications,
+  primarily with Angular and TypeScript, alongside full-stack development and backend experience.
+  I enjoy understanding a system as a whole — from the interface and application architecture to
+  APIs, data, testing, performance, and deployment. My interests have gradually expanded beyond
+  everyday software development into security, intelligent systems, computer engineering, and
+  research.
 
 experience:
   - role: "Software Engineer"
@@ -26,24 +26,42 @@ experience:
       - "Leveraged AI tools to enhance debugging and development workflows"
 
 projects:
-  - name: "SEO Analytics Dashboard"
+  - name: "SEO Dashboard"
     type: "Full-Stack"
-    stack: ["Angular", "Node.js", "MongoDB", "TypeScript", "Express.js"]
+    stack: ["Angular", "TypeScript", "Node.js", "Express.js", "MongoDB", "Technical SEO"]
     description: >-
-      An SEO analysis tool that extracts key on-page elements (meta tags, headings, Open Graph,
-      images) from any URL and scores them 0–100. Includes persistent analysis history, domain
-      trend charts, score delta tracking, and JSON export.
+      A web-based SEO analysis tool for evaluating pages, metadata, Open Graph data, canonical
+      URLs, accessibility signals, and other technical SEO factors. Extracts key on-page elements
+      from any URL and scores them 0–100, with persistent analysis history, domain trend charts,
+      score delta tracking, and JSON export.
     repo: "https://github.com/malakh727/seo-dashboard"
+    liveUrl: null
+  - name: "AI Code Security Study"
+    type: "Research"
+    stack: ["AI", "Security", "Research", "JavaScript"]
+    description: >-
+      A research project investigating vulnerabilities in AI-generated web code through an
+      expanded test-case dataset and security analysis.
+    repo: "https://github.com/malakh727/ai-code-security-study"
     liveUrl: null
   - name: "Reading Tracker"
     type: "Frontend"
-    stack: ["Next.js", "React", "Zustand", "TypeScript", "Tailwind"]
+    stack: ["React", "Next.js", "TypeScript", "Zustand", "Tailwind"]
     description: >-
-      A reading tracker app for books, articles, and more. Supports personal shelves
-      (Want to Read / Reading / Finished), star ratings, progress tracking (pages, words, hours),
-      and book lookup via the Open Library API. Fully client-side with localStorage persistence.
+      A personal reading application exploring modern React development, application state,
+      and user experience. Supports personal shelves (Want to Read / Reading / Finished), star
+      ratings, progress tracking (pages, words, hours), and book lookup via the Open Library API.
+      Fully client-side with localStorage persistence.
     repo: "https://github.com/malakh727/reading-tracker"
     liveUrl: null
+  - name: "Wing Meets Star"
+    type: "Personal Project"
+    stack: ["Astro", "Web"]
+    description: >-
+      My personal digital space — combining software, writing, curiosity, and the things I keep
+      returning to.
+    repo: "https://github.com/malakh727/wing-meets-star"
+    liveUrl: "https://wing-meets-star.vercel.app/"
   - name: "In-One-Touch"
     type: "Full-Stack"
     stack: ["React", "Node.js", "PostgreSQL", "Docker", "Express.js"]
@@ -63,22 +81,40 @@ projects:
     repo: "https://github.com/malakh727/.net-task-flow"
     liveUrl: null
 
+research:
+  - title: "Is AI-Generated Web Code Vulnerability-Free?"
+    venue: "Conference Paper · 2026"
+    description: >-
+      Research investigating the security vulnerabilities that can emerge in AI-generated web
+      code and evaluating AI-generated implementations through systematic security analysis.
+    links:
+      - label: "View the paper on IEEE Xplore ↗"
+        href: "https://ieeexplore.ieee.org/document/11657834"
+  - title: "Molecular Physics"
+    venue: "Journal Publication · 2025"
+    description: >-
+      Co-authored research investigating molecular isotopic effects in CO₂, published in
+      Molecular Physics.
+    links:
+      - label: "Read the paper ↗"
+        href: "https://doi.org/10.1080/00268976.2025.2550568"
+
 skillGroups:
-  - label: "Frontend"
+  - label: "Web & Application Development"
     skills:
       [
         "Angular",
-        "Astro",
+        "TypeScript",
+        "JavaScript",
         "React",
         "Next.js",
-        "JavaScript",
-        "TypeScript",
-        "HTML",
-        "CSS",
-        "Tailwind",
+        "Astro",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
         "DaisyUI",
       ]
-  - label: "Backend"
+  - label: "Backend & Data"
     skills:
       [
         "Node.js",
@@ -89,12 +125,12 @@ skillGroups:
         "Frontmatter CMS",
         "Deno",
       ]
-  - label: "Testing"
-    skills: ["Karma", "Spectator", "Cypress", "Playwright"]
-  - label: "SEO & Analytics"
-    skills: ["Technical SEO", "Google Search Console", "Google Analytics 4"]
-  - label: "Tools"
-    skills: ["Git", "Docker", "Monorepo", "Linux", "Figma"]
+  - label: "Testing & Quality"
+    skills: ["Cypress", "Playwright", "Karma", "Spectator"]
+  - label: "SEO, Performance & Analytics"
+    skills: ["Technical SEO", "Google Search Console", "GA4"]
+  - label: "Infrastructure & Tools"
+    skills: ["Git", "Docker", "Monorepo", "Linux", "AWS", "Vercel", "Figma"]
   - label: "Concepts"
     skills:
       ["Data Structures & Algorithms", "Performance Optimisation", "REST APIs"]
@@ -107,7 +143,7 @@ education:
   - degree: "MSc in Smart and Secure Computer Engineering Systems"
     school: "The Hashemite University"
     period: "2025 – present"
-    note: null
+    note: "Expanding my background across computer engineering, cybersecurity, intelligent systems, and research methodology"
   - degree: "BSc in Computer Engineering"
     school: "Al-Balqa Applied University — FET"
     period: "2018 – 2023"
@@ -115,10 +151,6 @@ education:
 
 activities:
   - text: "Led frontend learning sessions (HTML, CSS, JavaScript) and contributed to technical content initiatives at IEEE BAU CS"
-  - text: "Co-authored an astronomy research paper published in Molecular Physics (2025)."
-    links:
-      - label: "Paper ↗"
-        href: "https://www.tandfonline.com/doi/full/10.1080/00268976.2025.2550568"
   - text: "Mentored an intern on a translation-related project at Beno, providing guidance and reviewing deliverables"
 
 contact:

@@ -24,6 +24,14 @@ const portfolioSchema = z.object({
       liveUrl: z.string().nullable().optional(),
     })
   ),
+  research: z.array(
+    z.object({
+      title: z.string(),
+      venue: z.string(),
+      description: z.string(),
+      links: z.array(z.object({ label: z.string(), href: z.string() })),
+    })
+  ),
   skillGroups: z.array(
     z.object({
       label: z.string(),
