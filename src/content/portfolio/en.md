@@ -53,7 +53,7 @@ projects:
       ratings, progress tracking (pages, words, hours), and book lookup via the Open Library API.
       Fully client-side with localStorage persistence.
     repo: "https://github.com/malakh727/reading-tracker"
-    liveUrl: null
+    liveUrl: "https://reading-tracker.pages.dev/"
   - name: "Wing Meets Star"
     type: "Personal Project"
     stack: ["Astro", "Web"]
@@ -61,7 +61,7 @@ projects:
       My personal digital space — combining software, writing, curiosity, and the things I keep
       returning to.
     repo: "https://github.com/malakh727/wing-meets-star"
-    liveUrl: "https://wing-meets-star.vercel.app/"
+    liveUrl: "https://wing-meets-star.pages.dev/"
   - name: "In-One-Touch"
     type: "Full-Stack"
     stack: ["React", "Node.js", "PostgreSQL", "Docker", "Express.js"]

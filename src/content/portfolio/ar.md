@@ -51,14 +51,14 @@ projects:
       (أريد القراءة / أقرأ الآن / تم الانتهاء)، التقييم بنظام النجوم، تتبع تقدم القراءة،
       والبحث الفوري عن الكتب عبر Open Library API.
     repo: "https://github.com/malakh727/reading-tracker"
-    liveUrl: null
+    liveUrl: "https://reading-tracker.pages.dev/"
   - name: "Wing Meets Star"
     type: "Personal Project"
     stack: ["Astro", "Web"]
     description: >-
       مساحتي الرقمية الشخصية — حيث تلتقي البرمجة بالكتابة والفضول، وكل ما أعود إليه مراراً.
     repo: "https://github.com/malakh727/wing-meets-star"
-    liveUrl: "https://wing-meets-star.vercel.app/"
+    liveUrl: "https://wing-meets-star.pages.dev/"
   - name: "In-One-Touch"
     type: "Full-Stack"
     stack: ["React", "Node.js", "PostgreSQL", "Docker", "Express.js"]
