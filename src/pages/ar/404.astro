@@ -1,0 +1,34 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="الصفحة غير موجودة" description="هذه الصفحة غير موجودة." lang="ar">
+  <div class="max-w-2xl mx-auto px-6 py-32 text-center">
+    <p class="font-label text-sm text-primary tracking-widest mb-4">404</p>
+    <h1
+      class="font-display font-semibold text-on-surface"
+      style="font-size: 3rem; letter-spacing: -0.01em; line-height: 1.2;"
+    >
+      هذه النجمة ليست على الخريطة
+    </h1>
+    <p class="font-body text-lg text-on-surface-muted mt-6 leading-relaxed">
+      الصفحة التي تبحث عنها غير موجودة، أو ربما نُقلت.
+    </p>
+    <div class="flex flex-wrap justify-center gap-4 mt-12">
+      <a
+        href="/ar"
+        class="font-label text-sm px-5 py-2.5 rounded text-surface font-medium"
+        style="background: linear-gradient(135deg, #B076E8, #b8a9d1);"
+      >
+        العودة إلى الرئيسية
+      </a>
+      <a
+        href="/ar/stars"
+        class="font-label text-sm px-5 py-2.5 rounded font-medium"
+        style="background-color: transparent; border: 1px solid rgba(46,196,196,0.5); color: #2EC4C4;"
+      >
+        تصفّح النجوم
+      </a>
+    </div>
+  </div>
+</BaseLayout>
