@@ -77,7 +77,7 @@ const { title, description, summary, experience, projects, research, skillGroups
               </a>
               {proj.liveUrl && (
                 <a href={proj.liveUrl} target="_blank" rel="noopener noreferrer" class="font-label text-sm text-tertiary hover:opacity-80 transition-opacity">
-                  عرض مباشر ↗
+                  {proj.liveLabel ?? 'عرض مباشر'} ↗
                 </a>
               )}
             </div>

@@ -28,12 +28,13 @@ experience:
 projects:
   - name: "SEO Dashboard"
     type: "Full-Stack"
-    stack: ["Angular", "TypeScript", "Node.js", "Express.js", "MongoDB", "Technical SEO"]
+    stack: ["Angular", "TypeScript", "Hono", "Cloudflare Workers", "D1 (SQLite)", "Technical SEO"]
     description: >-
       A web-based SEO analysis tool for evaluating pages, metadata, Open Graph data, canonical
       URLs, accessibility signals, and other technical SEO factors. Extracts key on-page elements
-      from any URL and scores them 0–100, with persistent analysis history, domain trend charts,
-      score delta tracking, and JSON export.
+      from any URL and scores them 0–100, with analysis history, domain trend charts, score delta
+      tracking, shareable reports, and JSON export. The API runs on Cloudflare Workers with D1 and
+      fetches pages through an SSRF guard.
     repo: "https://github.com/malakh727/seo-dashboard"
     liveUrl: "https://seo-dashboard.malak-hasan727.workers.dev/"
   - name: "AI Code Security Study"
@@ -54,6 +55,16 @@ projects:
       Fully client-side with localStorage persistence.
     repo: "https://github.com/malakh727/reading-tracker"
     liveUrl: "https://reading-tracker-6gf.pages.dev/"
+  - name: "Jobbr"
+    type: "Frontend"
+    stack: ["React", "TypeScript", "Vite", "Tailwind", "Zustand", "i18next", "Cloudflare Pages"]
+    description: >-
+      A bilingual (English/Arabic) remote job board with a fully mirrored RTL layout and light and
+      dark themes. Searches live listings from the Himalayas jobs API through a small Cloudflare
+      Pages Function proxy, with bookmarks, a validated apply-with-CV form (React Hook Form + Zod),
+      and an applications tracker. Applying is a demo: nothing is sent to employers.
+    repo: "https://github.com/malakh727/jobber"
+    liveUrl: "https://jobber-d35.pages.dev/"
   - name: "Wing Meets Star"
     type: "Personal Project"
     stack: ["Astro", "Web"]
@@ -80,6 +91,28 @@ projects:
       with Entity Framework Core and SQLite.
     repo: "https://github.com/malakh727/.net-task-flow"
     liveUrl: null
+  - name: "Traffic Sign CNN"
+    type: "Machine Learning"
+    stack: ["Python", "NumPy", "JavaScript", "Neural Networks"]
+    description: >-
+      A convolutional neural network written from scratch in NumPy, with no ML framework, that
+      recognises 10 traffic signs drawn on a 19 × 19 grid, with 93% accuracy on the course test
+      set. The same model also runs in the browser: draw a sign and see it classified. A parity
+      test confirms the JavaScript port gives the same answers as Python. Built for a university
+      AI and machine learning course.
+    repo: "https://github.com/malakh727/cnn-predict-sign-direction"
+    liveUrl: "https://cnn-sign-demo.pages.dev/"
+  - name: "Kepler Exoplanet Detection"
+    type: "Data Science"
+    stack: ["Python", "scikit-learn", "pandas", "imbalanced-learn", "Jupyter"]
+    description: >-
+      A classical machine learning pipeline that flags exoplanet-hosting stars from NASA Kepler
+      light curves: outlier handling, statistical and FFT features, PCA, SMOTE for a 136:1 class
+      imbalance, and an RBF-kernel SVM tuned for recall. It finds all 5 planets in the test set,
+      at the cost of many false alarms. Built for a Big Data Analytics course.
+    repo: "https://github.com/malakh727/kepler-exoplanet-detection"
+    liveUrl: "https://nbviewer.org/github/malakh727/kepler-exoplanet-detection/blob/main/exoplanet_assignment.ipynb"
+    liveLabel: "View Notebook"
 
 research:
   - title: "Is AI-Generated Web Code Vulnerability-Free?"

@@ -26,12 +26,13 @@ experience:
 projects:
   - name: "لوحة تحليلات SEO"
     type: "Full-Stack"
-    stack: ["Angular", "TypeScript", "Node.js", "Express.js", "MongoDB", "Technical SEO"]
+    stack: ["Angular", "TypeScript", "Hono", "Cloudflare Workers", "D1 (SQLite)", "Technical SEO"]
     description: >-
       أداة ويب لتحليل الـ SEO، تقوم بتقييم الصفحات والبيانات الوصفية (Metadata) وبيانات Open Graph
       والروابط الأساسية (Canonical URLs) ومؤشرات إمكانية الوصول (Accessibility) وغيرها من عوامل الـ SEO التقني.
       تستخرج العناصر الأساسية لأي رابط وتقيّمها برقم من 0 إلى 100، مع سجل للتحليلات السابقة،
-      ومخططات بيانية للمقارنة، وتتبع التغييرات في النتائج، وميزة تصدير البيانات بصيغة JSON.
+      ومخططات بيانية للمقارنة، وتتبع التغييرات في النتائج، وتقارير قابلة للمشاركة، وتصدير البيانات بصيغة JSON.
+      تعمل الواجهة البرمجية على Cloudflare Workers مع قاعدة بيانات D1، وتجلب الصفحات عبر حماية من هجمات SSRF.
     repo: "https://github.com/malakh727/seo-dashboard"
     liveUrl: "https://seo-dashboard.malak-hasan727.workers.dev/"
   - name: "دراسة أمان الكود المولّد بالذكاء الاصطناعي"
@@ -52,6 +53,16 @@ projects:
       والبحث الفوري عن الكتب عبر Open Library API.
     repo: "https://github.com/malakh727/reading-tracker"
     liveUrl: "https://reading-tracker-6gf.pages.dev/"
+  - name: "Jobbr"
+    type: "Frontend"
+    stack: ["React", "TypeScript", "Vite", "Tailwind", "Zustand", "i18next", "Cloudflare Pages"]
+    description: >-
+      منصة للوظائف عن بُعد بلغتين (العربية والإنجليزية)، تنعكس واجهتها بالكامل عند التبديل إلى العربية (RTL)،
+      وتدعم الوضعين الفاتح والداكن. تعرض وظائف حقيقية من Himalayas API عبر وسيط (Proxy) صغير يعمل كـ
+      Cloudflare Pages Function، مع حفظ الوظائف المفضلة، ونموذج تقديم مرفق بالسيرة الذاتية مع التحقق من
+      المدخلات (React Hook Form + Zod)، وصفحة لمتابعة الطلبات. التقديم تجريبي، ولا يُرسَل أي شيء إلى أصحاب العمل.
+    repo: "https://github.com/malakh727/jobber"
+    liveUrl: "https://jobber-d35.pages.dev/"
   - name: "Wing Meets Star"
     type: "Personal Project"
     stack: ["Astro", "Web"]
@@ -77,6 +88,28 @@ projects:
       مع إعدادات CORS وتخزين دائم للبيانات باستخدام Entity Framework Core و SQLite.
     repo: "https://github.com/malakh727/.net-task-flow"
     liveUrl: null
+  - name: "مصنّف إشارات المرور (CNN)"
+    type: "Machine Learning"
+    stack: ["Python", "NumPy", "JavaScript", "Neural Networks"]
+    description: >-
+      شبكة عصبية التفافية (CNN) مكتوبة من الصفر باستخدام NumPy دون أي مكتبة جاهزة لتعلّم الآلة، تتعرّف على
+      10 إشارات مرور مرسومة على شبكة 19 × 19، بدقة 93% على بيانات الاختبار الخاصة بالمساق. يعمل النموذج نفسه
+      أيضاً في المتصفح: ارسم إشارة وشاهد تصنيفها فوراً. ويؤكد اختبار تطابق (Parity Test) أن نسخة JavaScript
+      تعطي نتائج Python نفسها. مشروع لمساق جامعي في الذكاء الاصطناعي وتعلّم الآلة.
+    repo: "https://github.com/malakh727/cnn-predict-sign-direction"
+    liveUrl: "https://cnn-sign-demo.pages.dev/"
+  - name: "اكتشاف الكواكب الخارجية من بيانات Kepler"
+    type: "Data Science"
+    stack: ["Python", "scikit-learn", "pandas", "imbalanced-learn", "Jupyter"]
+    description: >-
+      خط معالجة (Pipeline) لتعلّم الآلة التقليدي يرصد النجوم التي تدور حولها كواكب خارجية من منحنيات
+      السطوع (Light Curves) التي رصدها تلسكوب Kepler التابع لناسا: معالجة القيم المتطرفة، واستخراج خصائص
+      إحصائية وخصائص FFT، وتقليل الأبعاد بـ PCA، وموازنة فئات غير متوازنة بنسبة 136:1 باستخدام SMOTE، ثم
+      نموذج SVM بنواة RBF مضبوط لأعلى استرجاع (Recall). يكتشف الكواكب الخمسة كلها في بيانات الاختبار،
+      مقابل عدد كبير من الإنذارات الخاطئة. مشروع لمساق تحليل البيانات الضخمة.
+    repo: "https://github.com/malakh727/kepler-exoplanet-detection"
+    liveUrl: "https://nbviewer.org/github/malakh727/kepler-exoplanet-detection/blob/main/exoplanet_assignment.ipynb"
+    liveLabel: "عرض الـ Notebook"
 
 research:
   - title: "Is AI-Generated Web Code Vulnerability-Free?"
