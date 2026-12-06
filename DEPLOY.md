@@ -20,7 +20,7 @@ The site is fully static: `astro build` writes plain HTML, CSS and JS to `dist/`
 
 4. **Save and Deploy**. Every push to `master` then redeploys.
 
-If `wing-meets-star` is taken and you pick another project name, update the Wing Meets Star `liveUrl` in `src/content/portfolio/en.md` and `ar.md` to match.
+Cloudflare does not refuse a project name whose `pages.dev` address is already used by someone else: it quietly adds a few random characters (for example `reading-tracker-6gf.pages.dev`). After the first deploy, check the address on the project page. If it is not `wing-meets-star.pages.dev`, update the Wing Meets Star `liveUrl` in `src/content/portfolio/en.md` and `ar.md` to match.
 
 ## Checks after deploying
 

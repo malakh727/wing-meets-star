@@ -53,7 +53,7 @@ projects:
       ratings, progress tracking (pages, words, hours), and book lookup via the Open Library API.
       Fully client-side with localStorage persistence.
     repo: "https://github.com/malakh727/reading-tracker"
-    liveUrl: "https://reading-tracker.pages.dev/"
+    liveUrl: "https://reading-tracker-6gf.pages.dev/"
   - name: "Wing Meets Star"
     type: "Personal Project"
     stack: ["Astro", "Web"]

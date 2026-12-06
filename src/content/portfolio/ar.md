@@ -51,7 +51,7 @@ projects:
       (أريد القراءة / أقرأ الآن / تم الانتهاء)، التقييم بنظام النجوم، تتبع تقدم القراءة،
       والبحث الفوري عن الكتب عبر Open Library API.
     repo: "https://github.com/malakh727/reading-tracker"
-    liveUrl: "https://reading-tracker.pages.dev/"
+    liveUrl: "https://reading-tracker-6gf.pages.dev/"
   - name: "Wing Meets Star"
     type: "Personal Project"
     stack: ["Astro", "Web"]
