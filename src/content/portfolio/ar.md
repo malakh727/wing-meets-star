@@ -33,7 +33,7 @@ projects:
       تستخرج العناصر الأساسية لأي رابط وتقيّمها برقم من 0 إلى 100، مع سجل للتحليلات السابقة،
       ومخططات بيانية للمقارنة، وتتبع التغييرات في النتائج، وميزة تصدير البيانات بصيغة JSON.
     repo: "https://github.com/malakh727/seo-dashboard"
-    liveUrl: null
+    liveUrl: "https://seo-dashboard.malak-hasan727.workers.dev/"
   - name: "دراسة أمان الكود المولّد بالذكاء الاصطناعي"
     type: "Research"
     stack: ["AI", "Security", "Research", "JavaScript"]

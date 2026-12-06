@@ -35,7 +35,7 @@ projects:
       from any URL and scores them 0–100, with persistent analysis history, domain trend charts,
       score delta tracking, and JSON export.
     repo: "https://github.com/malakh727/seo-dashboard"
-    liveUrl: null
+    liveUrl: "https://seo-dashboard.malak-hasan727.workers.dev/"
   - name: "AI Code Security Study"
     type: "Research"
     stack: ["AI", "Security", "Research", "JavaScript"]
