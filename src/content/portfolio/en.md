@@ -36,15 +36,17 @@ projects:
       score delta tracking, and JSON export.
     repo: "https://github.com/malakh727/seo-dashboard"
     liveUrl: "https://seo-dashboard.malak-hasan727.workers.dev/"
+    image: "../../assets/projects/seo-dashboard.png"
   - name: "Jobbr"
     type: "Frontend"
     stack: ["React", "TypeScript", "Vite", "Tailwind", "Zustand", "i18n / RTL"]
     description: >-
-      A job board for remote roles that searches live listings from the Himalayas jobs API, with
-      bookmarks, a demo application flow, and application tracking. Fully bilingual
+      A job board for remote roles, built on the Himalayas jobs API with sample listings as a
+      fallback. It has bookmarks, a demo application flow, and application tracking. Fully bilingual
       (English/Arabic with a mirrored RTL layout), with light and dark themes.
     repo: "https://github.com/malakh727/jobber"
     liveUrl: "https://jobber-d35.pages.dev/"
+    image: "../../assets/projects/jobbr.png"
   - name: "Traffic Sign CNN"
     type: "Machine Learning"
     stack: ["Python", "NumPy", "CNN", "JavaScript"]
@@ -54,6 +56,8 @@ projects:
       model in the browser: draw a sign and see how it is classified.
     repo: "https://github.com/malakh727/cnn-predict-sign-direction"
     liveUrl: "https://cnn-sign-demo.pages.dev/"
+    image: "../../assets/projects/traffic-sign-cnn.png"
+    article: "/blog/teaching-a-cnn-to-read-direction-signs"
   - name: "Reading Tracker"
     type: "Frontend"
     stack: ["React", "Next.js", "TypeScript", "Zustand", "Tailwind"]
@@ -64,6 +68,7 @@ projects:
       Fully client-side with localStorage persistence.
     repo: "https://github.com/malakh727/reading-tracker"
     liveUrl: "https://reading-tracker-6gf.pages.dev/"
+    image: "../../assets/projects/reading-tracker.png"
   - name: "AI Code Security Study"
     type: "Research"
     stack: ["AI", "Security", "Research", "JavaScript"]
@@ -81,7 +86,7 @@ projects:
       for recall, it flags all 5 exoplanet stars in the test set at the cost of many false alarms.
     repo: "https://github.com/malakh727/kepler-exoplanet-detection"
     liveUrl: "https://github.com/malakh727/kepler-exoplanet-detection/blob/main/exoplanet_assignment.ipynb"
-    liveLabel: "View Notebook"
+    liveLabel: "View notebook"
   - name: "Wing Meets Star"
     type: "Personal Project"
     stack: ["Astro", "Web"]

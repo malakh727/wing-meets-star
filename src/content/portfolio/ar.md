@@ -34,15 +34,17 @@ projects:
       ومخططات بيانية للمقارنة، وتتبع التغييرات في النتائج، وميزة تصدير البيانات بصيغة JSON.
     repo: "https://github.com/malakh727/seo-dashboard"
     liveUrl: "https://seo-dashboard.malak-hasan727.workers.dev/"
+    image: "../../assets/projects/seo-dashboard.png"
   - name: "Jobbr"
     type: "Frontend"
     stack: ["React", "TypeScript", "Vite", "Tailwind", "Zustand", "i18n / RTL"]
     description: >-
-      منصة للبحث عن وظائف عن بُعد تعرض إعلانات حقيقية ومباشرة من Himalayas API، مع حفظ الوظائف
+      منصة للبحث عن وظائف عن بُعد مبنية على Himalayas API، مع وظائف نموذجية بديلة عند تعذّر الاتصال، وحفظ الوظائف
       ونموذج تقديم تجريبي ومتابعة الطلبات. تدعم العربية والإنجليزية بالكامل مع واجهة RTL،
       إضافة إلى المظهرين الفاتح والداكن.
     repo: "https://github.com/malakh727/jobber"
     liveUrl: "https://jobber-d35.pages.dev/"
+    image: "../../assets/projects/jobbr.png"
   - name: "شبكة CNN للتعرّف على إشارات المرور"
     type: "Machine Learning"
     stack: ["Python", "NumPy", "CNN", "JavaScript"]
@@ -52,6 +54,7 @@ projects:
       في المتصفح: ارسم إشارة وشاهد كيف يصنّفها.
     repo: "https://github.com/malakh727/cnn-predict-sign-direction"
     liveUrl: "https://cnn-sign-demo.pages.dev/"
+    image: "../../assets/projects/traffic-sign-cnn.png"
   - name: "متتبع القراءة"
     type: "Frontend"
     stack: ["React", "Next.js", "TypeScript", "Zustand", "Tailwind"]
@@ -62,6 +65,7 @@ projects:
       والبحث الفوري عن الكتب عبر Open Library API.
     repo: "https://github.com/malakh727/reading-tracker"
     liveUrl: "https://reading-tracker-6gf.pages.dev/"
+    image: "../../assets/projects/reading-tracker.png"
   - name: "دراسة أمان الكود المولّد بالذكاء الاصطناعي"
     type: "Research"
     stack: ["AI", "Security", "Research", "JavaScript"]

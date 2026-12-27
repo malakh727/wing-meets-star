@@ -1,7 +1,7 @@
-import { defineCollection, z } from "astro:content";
+import { defineCollection, z, type SchemaContext } from "astro:content";
 import { glob } from "astro/loaders";
 
-const portfolioSchema = z.object({
+const portfolioSchema = ({ image }: SchemaContext) => z.object({
   title: z.string(),
   description: z.string().optional(),
   summary: z.string(),
@@ -24,6 +24,9 @@ const portfolioSchema = z.object({
       liveUrl: z.string().nullable().optional(),
       // Overrides the default "Live Demo" link text, e.g. for a notebook
       liveLabel: z.string().optional(),
+      // A screenshot (1280×800) makes the project featured
+      image: image().optional(),
+      article: z.string().optional(),
     })
   ),
   research: z.array(
