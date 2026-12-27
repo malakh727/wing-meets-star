@@ -22,6 +22,8 @@ const portfolioSchema = z.object({
       description: z.string(),
       repo: z.string(),
       liveUrl: z.string().nullable().optional(),
+      // Overrides the default "Live Demo" link text, e.g. for a notebook
+      liveLabel: z.string().optional(),
     })
   ),
   research: z.array(

@@ -112,10 +112,10 @@
   transition: opacity 0.55s ease, transform 0.55s ease;
 }
 
-.reveal-stagger.is-visible > *:nth-child(1) { opacity: 1; transform: none; transition-delay: 0ms; }
-.reveal-stagger.is-visible > *:nth-child(2) { opacity: 1; transform: none; transition-delay: 70ms; }
-.reveal-stagger.is-visible > *:nth-child(3) { opacity: 1; transform: none; transition-delay: 140ms; }
-.reveal-stagger.is-visible > *:nth-child(4) { opacity: 1; transform: none; transition-delay: 210ms; }
+.reveal-stagger.is-visible > * { opacity: 1; transform: none; }
+.reveal-stagger.is-visible > *:nth-child(4n + 2) { transition-delay: 70ms; }
+.reveal-stagger.is-visible > *:nth-child(4n + 3) { transition-delay: 140ms; }
+.reveal-stagger.is-visible > *:nth-child(4n + 4) { transition-delay: 210ms; }
 
 /* Subtle float — for decorative accent elements */
 @keyframes float {

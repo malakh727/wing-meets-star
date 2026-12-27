@@ -27,8 +27,8 @@ const { title, description, summary, experience, projects, research, skillGroups
         <h2 class="font-label text-sm text-on-surface uppercase tracking-widest">الخبرة</h2>
       </div>
       {experience.map((job) => (
-        <div class="relative pe-6 border-e border-outline-variant">
-          <div class="absolute -end-1.5 top-2 w-3 h-3 rounded-full bg-surface border-2" style="border-color: var(--color-primary); opacity: 0.8;" />
+        <div class="relative ps-6 border-s border-outline-variant">
+          <div class="absolute -start-1.5 top-2 w-3 h-3 rounded-full bg-surface border-2" style="border-color: var(--color-primary); opacity: 0.8;" />
           <div class="mb-2 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
             <div>
               <span class="font-display font-semibold text-on-surface" style="font-size: 1.25rem;">{job.role}</span>
@@ -66,7 +66,7 @@ const { title, description, summary, experience, projects, research, skillGroups
               </div>
               <div class="flex flex-wrap gap-2 mb-4">
                 {proj.stack.map((s) => (
-                  <span class="font-label text-xs text-on-surface-muted px-2.5 py-1 rounded" style="background-color: #2a2a2c;">{s}</span>
+                  <span class="font-label text-xs text-on-surface-muted px-2.5 py-1 rounded" style="background-color: #2a2a2c;"><bdi>{s}</bdi></span>
                 ))}
               </div>
               <p class="font-body text-base text-on-surface-muted leading-relaxed">{proj.description}</p>
@@ -77,7 +77,7 @@ const { title, description, summary, experience, projects, research, skillGroups
               </a>
               {proj.liveUrl && (
                 <a href={proj.liveUrl} target="_blank" rel="noopener noreferrer" class="font-label text-sm text-tertiary hover:opacity-80 transition-opacity">
-                  عرض مباشر ↗
+                  {proj.liveLabel ?? "عرض مباشر"} ↗
                 </a>
               )}
             </div>
@@ -94,10 +94,10 @@ const { title, description, summary, experience, projects, research, skillGroups
       </div>
       <div class="space-y-10">
         {research.map((r) => (
-          <div class="relative pe-6 border-e border-outline-variant">
-            <div class="absolute -end-1.5 top-2 w-3 h-3 rounded-full bg-surface border-2" style="border-color: var(--color-tertiary); opacity: 0.8;" />
+          <div class="relative ps-6 border-s border-outline-variant">
+            <div class="absolute -start-1.5 top-2 w-3 h-3 rounded-full bg-surface border-2" style="border-color: var(--color-tertiary); opacity: 0.8;" />
             <div class="mb-2 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
-              <h3 class="font-display font-semibold text-on-surface" style="font-size: 1.15rem;">{r.title}</h3>
+              <h3 class="font-display font-semibold text-on-surface" style="font-size: 1.15rem;"><bdi>{r.title}</bdi></h3>
               <span class="font-label text-sm text-tertiary shrink-0">{r.venue}</span>
             </div>
             <p class="font-body text-base text-on-surface-muted leading-relaxed mb-3">{r.description}</p>
@@ -125,7 +125,7 @@ const { title, description, summary, experience, projects, research, skillGroups
             </span>
             <div class="flex flex-wrap gap-2">
               {group.skills.map((s) => (
-                <span class="font-label text-sm text-on-surface-muted px-3 py-1.5 rounded" style="background-color: #2a2a2c;">{s}</span>
+                <span class="font-label text-sm text-on-surface-muted px-3 py-1.5 rounded" style="background-color: #2a2a2c;"><bdi>{s}</bdi></span>
               ))}
             </div>
           </div>

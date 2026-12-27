@@ -28,7 +28,7 @@ experience:
 projects:
   - name: "SEO Dashboard"
     type: "Full-Stack"
-    stack: ["Angular", "TypeScript", "Node.js", "Express.js", "MongoDB", "Technical SEO"]
+    stack: ["Angular", "TypeScript", "Cloudflare Workers", "Hono", "D1", "Technical SEO"]
     description: >-
       A web-based SEO analysis tool for evaluating pages, metadata, Open Graph data, canonical
       URLs, accessibility signals, and other technical SEO factors. Extracts key on-page elements
@@ -36,14 +36,24 @@ projects:
       score delta tracking, and JSON export.
     repo: "https://github.com/malakh727/seo-dashboard"
     liveUrl: "https://seo-dashboard.malak-hasan727.workers.dev/"
-  - name: "AI Code Security Study"
-    type: "Research"
-    stack: ["AI", "Security", "Research", "JavaScript"]
+  - name: "Jobbr"
+    type: "Frontend"
+    stack: ["React", "TypeScript", "Vite", "Tailwind", "Zustand", "i18n / RTL"]
     description: >-
-      A research project investigating vulnerabilities in AI-generated web code through an
-      expanded test-case dataset and security analysis.
-    repo: "https://github.com/malakh727/ai-code-security-study"
-    liveUrl: null
+      A job board for remote roles that searches live listings from the Himalayas jobs API, with
+      bookmarks, a demo application flow, and application tracking. Fully bilingual
+      (English/Arabic with a mirrored RTL layout), with light and dark themes.
+    repo: "https://github.com/malakh727/jobber"
+    liveUrl: "https://jobber-d35.pages.dev/"
+  - name: "Traffic Sign CNN"
+    type: "Machine Learning"
+    stack: ["Python", "NumPy", "CNN", "JavaScript"]
+    description: >-
+      A convolutional neural network written from scratch in NumPy, with no ML framework, that
+      recognises 10 hand-drawn traffic signs with 93% test accuracy. The live demo runs the same
+      model in the browser: draw a sign and see how it is classified.
+    repo: "https://github.com/malakh727/cnn-predict-sign-direction"
+    liveUrl: "https://cnn-sign-demo.pages.dev/"
   - name: "Reading Tracker"
     type: "Frontend"
     stack: ["React", "Next.js", "TypeScript", "Zustand", "Tailwind"]
@@ -54,6 +64,24 @@ projects:
       Fully client-side with localStorage persistence.
     repo: "https://github.com/malakh727/reading-tracker"
     liveUrl: "https://reading-tracker-6gf.pages.dev/"
+  - name: "AI Code Security Study"
+    type: "Research"
+    stack: ["AI", "Security", "Research", "JavaScript"]
+    description: >-
+      A research project investigating vulnerabilities in AI-generated web code through an
+      expanded test-case dataset and security analysis.
+    repo: "https://github.com/malakh727/ai-code-security-study"
+    liveUrl: null
+  - name: "Kepler Exoplanet Detection"
+    type: "Data Science"
+    stack: ["Python", "Jupyter", "SVM", "PCA", "SMOTE"]
+    description: >-
+      A classical machine learning pipeline that looks for exoplanet host stars in NASA Kepler
+      light curves, working with 3,197 flux readings per star and a 136:1 class imbalance. Tuned
+      for recall, it flags all 5 exoplanet stars in the test set at the cost of many false alarms.
+    repo: "https://github.com/malakh727/kepler-exoplanet-detection"
+    liveUrl: "https://github.com/malakh727/kepler-exoplanet-detection/blob/main/exoplanet_assignment.ipynb"
+    liveLabel: "View Notebook"
   - name: "Wing Meets Star"
     type: "Personal Project"
     stack: ["Astro", "Web"]
@@ -67,7 +95,7 @@ projects:
     stack: ["React", "Node.js", "PostgreSQL", "Docker", "Express.js"]
     description: >-
       A full-stack IoT dashboard with a React frontend and a Node.js/Express REST API backed by
-      PostgreSQL via Prisma ORM. Containerised with Docker and deployed to Railway. Includes CORS
+      PostgreSQL via Prisma ORM. Containerised with Docker. Includes CORS
       configuration, input validation, and healthcheck endpoints.
     repo: "https://github.com/malakh727/in-one-touch"
     liveUrl: null

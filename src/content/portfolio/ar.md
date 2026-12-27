@@ -26,7 +26,7 @@ experience:
 projects:
   - name: "لوحة تحليلات SEO"
     type: "Full-Stack"
-    stack: ["Angular", "TypeScript", "Node.js", "Express.js", "MongoDB", "Technical SEO"]
+    stack: ["Angular", "TypeScript", "Cloudflare Workers", "Hono", "D1", "Technical SEO"]
     description: >-
       أداة ويب لتحليل الـ SEO، تقوم بتقييم الصفحات والبيانات الوصفية (Metadata) وبيانات Open Graph
       والروابط الأساسية (Canonical URLs) ومؤشرات إمكانية الوصول (Accessibility) وغيرها من عوامل الـ SEO التقني.
@@ -34,14 +34,24 @@ projects:
       ومخططات بيانية للمقارنة، وتتبع التغييرات في النتائج، وميزة تصدير البيانات بصيغة JSON.
     repo: "https://github.com/malakh727/seo-dashboard"
     liveUrl: "https://seo-dashboard.malak-hasan727.workers.dev/"
-  - name: "دراسة أمان الكود المولّد بالذكاء الاصطناعي"
-    type: "Research"
-    stack: ["AI", "Security", "Research", "JavaScript"]
+  - name: "Jobbr"
+    type: "Frontend"
+    stack: ["React", "TypeScript", "Vite", "Tailwind", "Zustand", "i18n / RTL"]
     description: >-
-      مشروع بحثي يدرس الثغرات الأمنية في كود الويب المولّد بالذكاء الاصطناعي، من خلال مجموعة موسّعة
-      من حالات الاختبار (Test Cases) وتحليل أمني منهجي.
-    repo: "https://github.com/malakh727/ai-code-security-study"
-    liveUrl: null
+      منصة للبحث عن وظائف عن بُعد تعرض إعلانات حقيقية ومباشرة من Himalayas API، مع حفظ الوظائف
+      ونموذج تقديم تجريبي ومتابعة الطلبات. تدعم العربية والإنجليزية بالكامل مع واجهة RTL،
+      إضافة إلى المظهرين الفاتح والداكن.
+    repo: "https://github.com/malakh727/jobber"
+    liveUrl: "https://jobber-d35.pages.dev/"
+  - name: "شبكة CNN للتعرّف على إشارات المرور"
+    type: "Machine Learning"
+    stack: ["Python", "NumPy", "CNN", "JavaScript"]
+    description: >-
+      شبكة عصبية التفافية (CNN) مكتوبة من الصفر باستخدام NumPy ودون أي إطار لتعلّم الآلة،
+      تتعرّف على 10 إشارات مرور مرسومة يدوياً بدقة 93% على بيانات الاختبار. يعمل النموذج نفسه
+      في المتصفح: ارسم إشارة وشاهد كيف يصنّفها.
+    repo: "https://github.com/malakh727/cnn-predict-sign-direction"
+    liveUrl: "https://cnn-sign-demo.pages.dev/"
   - name: "متتبع القراءة"
     type: "Frontend"
     stack: ["React", "Next.js", "TypeScript", "Zustand", "Tailwind"]
@@ -52,6 +62,24 @@ projects:
       والبحث الفوري عن الكتب عبر Open Library API.
     repo: "https://github.com/malakh727/reading-tracker"
     liveUrl: "https://reading-tracker-6gf.pages.dev/"
+  - name: "دراسة أمان الكود المولّد بالذكاء الاصطناعي"
+    type: "Research"
+    stack: ["AI", "Security", "Research", "JavaScript"]
+    description: >-
+      مشروع بحثي يدرس الثغرات الأمنية في كود الويب المولّد بالذكاء الاصطناعي، من خلال مجموعة موسّعة
+      من حالات الاختبار (Test Cases) وتحليل أمني منهجي.
+    repo: "https://github.com/malakh727/ai-code-security-study"
+    liveUrl: null
+  - name: "اكتشاف الكواكب الخارجية من بيانات Kepler"
+    type: "Data Science"
+    stack: ["Python", "Jupyter", "SVM", "PCA", "SMOTE"]
+    description: >-
+      نموذج تعلّم آلة كلاسيكي يبحث عن النجوم التي تستضيف كواكب خارجية في بيانات تلسكوب Kepler
+      التابع لناسا، مع 3,197 قراءة سطوع لكل نجم وعدم توازن بين الفئات بنسبة 136 إلى 1.
+      ضُبط النموذج كي لا يفوّت أي كوكب، فرصد النجوم الخمسة كلها في بيانات الاختبار مقابل كثير من الإنذارات الخاطئة.
+    repo: "https://github.com/malakh727/kepler-exoplanet-detection"
+    liveUrl: "https://github.com/malakh727/kepler-exoplanet-detection/blob/main/exoplanet_assignment.ipynb"
+    liveLabel: "عرض الدفتر"
   - name: "Wing Meets Star"
     type: "Personal Project"
     stack: ["Astro", "Web"]
@@ -64,7 +92,7 @@ projects:
     stack: ["React", "Node.js", "PostgreSQL", "Docker", "Express.js"]
     description: >-
       لوحة تحكم IoT متكاملة تعتمد على واجهة أمامية بـ React وواجهة برمجية REST API بـ Node.js/Express، 
-      مدعومة بقاعدة بيانات PostgreSQL عبر Prisma ORM. التطبيق مغلّف بالكامل باستخدام Docker ومنشور على منصة Railway، 
+      مدعومة بقاعدة بيانات PostgreSQL عبر Prisma ORM. التطبيق مغلّف بالكامل باستخدام Docker،
       ويشمل إعدادات الـ CORS، التحقق من المدخلات (Validation)، ونقاط فحص سلامة النظام (Health checks).
     repo: "https://github.com/malakh727/in-one-touch"
     liveUrl: null
